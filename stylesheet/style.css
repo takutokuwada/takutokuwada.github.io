@@ -96,7 +96,7 @@ p {
 }
 
 .my_carousel_caption::before{
-  content: url(../img/logoSymbol_White.png);
+  content: url(../img/logo.png);
   display: block;
 }
 
